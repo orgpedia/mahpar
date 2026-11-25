@@ -1,0 +1,28 @@
+{
+  "name": "202008211433150815.pdf",
+  "file_id": "f_0ad6916e9bcfbb1d",
+  "state": {
+    "edits_file": "202008211433150815.pdf.edits.yml",
+    "edits_hash": "",
+    "last_revision": 2,
+    "steps": {}
+  },
+  "status": "done",
+  "issues": {
+    "total": 0,
+    "by_code": {}
+  },
+  "versions": {
+    "glossary": {
+      "task": "glossary_tagger",
+      "version": "2",
+      "config_hash": "0117b7405a1d20dd"
+    }
+  },
+  "output": {
+    "path": "../../export/translate_/202008211433150815.pdf.en.json.zst",
+    "sha256": "f609cf912e92c2b927350130eb2c63ba1a57e0a007805d2079928b097980604f",
+    "size": 422,
+    "revision": 2
+  }
+}
