@@ -6,7 +6,7 @@
     "sha256": "f429319e2968191da2915a922b19327a4262d2dea30da913295e17f20fd1199c"
   },
   "state": {
-    "last_revision": 13,
+    "last_revision": 14,
     "edits_file": "201711221517460715.pdf.edits.yml",
     "edits_hash": "",
     "steps": {}
