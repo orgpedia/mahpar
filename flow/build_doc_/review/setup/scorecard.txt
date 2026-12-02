@@ -10,7 +10,7 @@ pages read by OCR                                         34                    
 scans (a page with no text layer)                  1 (0.6%)      0.2%              -         -         1 (1%)         -         0 (0%)      0.2%
 legacy font or hidden text, read by OCR          17 (10.6%)      1.3%              -         -     11 (10.5%)         -      6 (10.7%)      1.3%
 pages read by OCR [of pages]                      34 (7.1%)      1.2%              -         -      28 (9.2%)         -       6 (3.4%)      1.2%
-words a page (median)                                   234       248              -         -            240         -            231       248
+words a page (median)                                   234       248              -         -            238         -            231       248
 under 30 words a page                                0 (0%)        0%              -         -         0 (0%)         -         0 (0%)        0%
 characters not converted                           2 (1.2%)        2%              -         -       2 (1.9%)         -         0 (0%)        2%
 no subject                                         2 (1.2%)      0.1%              -         -       2 (1.9%)         -         0 (0%)      0.1%
@@ -26,7 +26,7 @@ a section found without its heading                45 (28%)      8.7%           
 with tables                                      65 (40.4%)     76.1%              -         -     40 (38.1%)         -     25 (44.6%)     76.1%
 a table cell spilling                                0 (0%)      1.9%              -         -         0 (0%)         -         0 (0%)      1.9%
 a scan's table not kept                              0 (0%)      0.1%              -         -         0 (0%)         -         0 (0%)      0.1%
-flagged: a sentence cut in two                   89 (55.3%)     20.3%              -         -     56 (53.3%)         -     33 (58.9%)!    20.3%
+flagged: a sentence cut in two                   59 (36.6%)     20.3%              -         -     39 (37.1%)         -     20 (35.7%)     20.3%
 flagged: a table to check                          45 (28%)      9.1%              -         -     31 (29.5%)         -       14 (25%)      9.1%
 flagged: list lines read as one paragraph          2 (1.2%)      0.8%              -         -       2 (1.9%)         -         0 (0%)      0.8%
 flagged: suspect characters                       11 (6.8%)     19.4%              -         -       6 (5.7%)         -       5 (8.9%)     19.4%
@@ -34,9 +34,6 @@ issue date = portal's date (of those read)      158 (99.4%)     99.6%           
 GR code = portal's code (of those read)                   -         -              -         -              -         -              -         -
 
 ! worse than mahbah, mahdis, mahtrib by 5 points or more
-
-the GRs behind each flag (to find the cause):
-  flagged: a sentence cut in two: 89 GRs, review/setup/scorecard/flagged_a_sentence_cut_in_two.tsv
   issue date differs from the portal's: 1 GRs (0 within a month), review/setup/scorecard/dates.tsv
 
 20 GRs for a person to mark (ok: y/n; note: what is wrong): review/setup/samples.tsv

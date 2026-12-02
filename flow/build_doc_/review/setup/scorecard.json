@@ -2,7 +2,7 @@
  "dept": "mahpar",
  "grs": 161,
  "set_aside": 0,
- "date": "2026-11-25",
+ "date": "2026-12-02",
  "run": {
   "listed": 161,
   "to_read": 161,
@@ -40,7 +40,7 @@
   "words a page (median)": {
    "all": 234,
    "before 2010": null,
-   "2010-2019": 240,
+   "2010-2019": 238,
    "from 2020": 231
   },
   "under 30 words a page": {
@@ -134,10 +134,10 @@
    "from 2020": 0.0
   },
   "flagged: a sentence cut in two": {
-   "all": 55.3,
+   "all": 36.6,
    "before 2010": null,
-   "2010-2019": 53.3,
-   "from 2020": 58.9
+   "2010-2019": 37.1,
+   "from 2020": 35.7
   },
   "flagged: a table to check": {
    "all": 28.0,
@@ -455,16 +455,16 @@
   },
   "flagged: a sentence cut in two": {
    "all": [
-    89,
+    59,
     161
    ],
    "before 2010": null,
    "2010-2019": [
-    56,
+    39,
     105
    ],
    "from 2020": [
-    33,
+    20,
     56
    ]
   },
@@ -548,9 +548,9 @@
   "core:block_unfinished": {
    "step": "block_check",
    "severity": "info",
-   "issues": 348,
-   "share": 55.3,
-   "grs": 89
+   "issues": 84,
+   "share": 36.6,
+   "grs": 59
   },
   "core:text_suspect": {
    "step": "text_check",
@@ -569,7 +569,7 @@
   "core:table_review": {
    "step": "block_check",
    "severity": "info",
-   "issues": 94,
+   "issues": 93,
    "share": 28.0,
    "grs": 45
   },

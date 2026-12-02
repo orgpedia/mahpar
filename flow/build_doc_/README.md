@@ -20,7 +20,7 @@ Over 161 files (written by `docflow export`).
 | role_check | `core:running_header` | warning | 2 | 1.2% | 7 |
 | role_check | `core:date_order` | warning | 4 | 2.5% | 4 |
 | role_check | `core:section_missing` | warning | 2 | 1.2% | 2 |
-| block_check | `core:block_unfinished` | info | 89 | 55.3% | 348 |
-| block_check | `core:table_review` | info | 45 | 28.0% | 94 |
+| block_check | `core:table_review` | info | 45 | 28.0% | 93 |
+| block_check | `core:block_unfinished` | info | 59 | 36.6% | 84 |
 | block_check | `core:lines_run_together` | info | 2 | 1.2% | 2 |
 <!-- /issues -->
