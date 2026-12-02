@@ -5,7 +5,13 @@
     "edits_file": "201909251214313615.pdf.edits.yml",
     "edits_hash": "",
     "last_revision": 3,
-    "steps": {}
+    "steps": {},
+    "steps_seen": {
+      "import": "d1f7867ee1b56b14 d1f7867ee1b56b14 1",
+      "glossary": "387ee77732c94807 0ce5165eb74e4704 1",
+      "translate_en": "- - 0",
+      "issues_report": "- - 1"
+    }
   },
   "status": "done",
   "issues": {
@@ -21,8 +27,15 @@
   },
   "output": {
     "path": "../../export/translate_/201909251214313615.pdf.en.json.zst",
-    "sha256": "14e59abea8218e294737b3a1e09932498f555b600752e8c879629f551995451a",
-    "size": 423,
-    "revision": 2
-  }
+    "sha256": "9fb189f51ab9bd467138c9e9b0f54ba4f90c62561fb3d54520189d870dfbc1c1",
+    "size": 451,
+    "revision": 3
+  },
+  "pages": 4,
+  "image_pages": 0,
+  "base": {
+    "sha256": "c55b91dcdf1f10cb48e6af68b33c8b6e81a4406b6b739d3320d401ba275cac3f",
+    "key": "d1f7867ee1b56b14"
+  },
+  "fingerprint_applies": "ee3e7dc385b577dc"
 }

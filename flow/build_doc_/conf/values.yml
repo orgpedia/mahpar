@@ -9,6 +9,7 @@ masthead_names: संसदीय\s*कार्य\s*विभाग
 masthead_words: संसदीय
 max_pages: 20
 ocr: gcv
+cloud_vision_budget: 0.0
 department:
   code: mahpar
   kind: department
