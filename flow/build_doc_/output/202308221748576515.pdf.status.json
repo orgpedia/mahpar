@@ -3,10 +3,11 @@
   "file_id": "f_e0a7009ba7ab6e60",
   "source": {
     "path": "input/pdfs/2023-08/202308221748576515.pdf",
-    "sha256": "e0a7009ba7ab6e60ee1dff80066435f5580a6896972042053d4aaeff2afa3a30"
+    "sha256": "e0a7009ba7ab6e60ee1dff80066435f5580a6896972042053d4aaeff2afa3a30",
+    "record_hash": "267d524263bda2c8"
   },
   "state": {
-    "last_revision": 33,
+    "last_revision": 34,
     "edits_file": "202308221748576515.pdf.edits.yml",
     "edits_hash": "",
     "steps": {
@@ -15,31 +16,6 @@
         "reason": "ValidationError: 1 validation error for GovFile\n  Value error, duplicate page numbers [type=value_error, input_value={'$schema_version': '3.2'...text']}, 'run': 'r17'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
         "at": "2026-12-08T06:47:11.517020+00:00"
       }
-    },
-    "steps_seen": {
-      "import": "e0a7009ba7ab6e60ee1dff80066435f5580a6896972042053d4aaeff2afa3a30 e0a7009ba7ab6e60ee1dff80066435f5580a6896972042053d4aaeff2afa3a30 1",
-      "text": "f7023c7f9b6c4fbe 6ff479c1431bab6d 1",
-      "text_kind": "df4aa9db70efac33 92787d664848178c 1",
-      "page_ocr": "- - 0",
-      "ocr_doubt": "b6618e6fb52a8d86 54ec94939bf86403 1",
-      "budget_ocr": "e512b1910242512d d864036295987ddb 1",
-      "gcv_page": "- - 0",
-      "words": "8271114d9eb1d77e 17d3a47f490f85fd 1",
-      "text_check": "e9f16772a2af45db 6031e6402bae33f8 1",
-      "shapes": "24c4dddfe09cb6ae 967d5aa1f0427fc9 1",
-      "lines": "14148c2d5fadebdd edb752884e119592 1",
-      "layout": "8a2c1b95a80d2930 ee760d98b2d930d6 1",
-      "tables": "bdd973a040c28be7 8a928c42212cfe87 1",
-      "table_check": "7194fe149e77077f 79149599355b35c6 1",
-      "split": "efe4afe009f46fd4 a6faab11cc3a4ea4 1",
-      "roles": "622c03f785afeaa5 07291a5bf30bf2ad 1",
-      "lists": "f10382f58784b9fe 4e03ea3f88e66ec2 1",
-      "role_check": "ac3daa9556f1ff1c 54c36e4a1f5b3570 1",
-      "block_check": "ccea4695bb676b15 54c36e4a1f5b3570 1",
-      "values": "9049e68d3635d07f e466fc90f2f73af3 1",
-      "issues_report": "760a9f9e3d55f6d9 - 1",
-      "repeats_report": "9be6d7dd0621707a - 1",
-      "tables_report": "8c27e3c10f0f024e - 1"
     }
   },
   "status": "failed",

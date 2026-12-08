@@ -3,10 +3,11 @@
   "file_id": "f_3e81d415e9e4aa1c",
   "source": {
     "path": "input/pdfs/2016-11/201611181557587115.pdf",
-    "sha256": "3e81d415e9e4aa1cb2e76c36c2b3ecf71de873aea34404a3f1da974d96b5ec25"
+    "sha256": "3e81d415e9e4aa1cb2e76c36c2b3ecf71de873aea34404a3f1da974d96b5ec25",
+    "record_hash": "6bd7071d2c22c1b3"
   },
   "state": {
-    "last_revision": 33,
+    "last_revision": 34,
     "edits_file": "201611181557587115.pdf.edits.yml",
     "edits_hash": "",
     "steps": {
@@ -15,31 +16,6 @@
         "reason": "ValidationError: 1 validation error for GovFile\n  Value error, duplicate page numbers [type=value_error, input_value={'$schema_version': '3.2'...text']}, 'run': 'r17'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
         "at": "2026-12-08T06:41:51.382452+00:00"
       }
-    },
-    "steps_seen": {
-      "import": "3e81d415e9e4aa1cb2e76c36c2b3ecf71de873aea34404a3f1da974d96b5ec25 3e81d415e9e4aa1cb2e76c36c2b3ecf71de873aea34404a3f1da974d96b5ec25 1",
-      "text": "d598e54a70763291 ec8bbadca913c341 1",
-      "text_kind": "53ea2ea1b06a4163 19fa1526138b2fc7 1",
-      "page_ocr": "- - 0",
-      "ocr_doubt": "f5d7c52dbe7c59d3 d3e21d855728c7b3 1",
-      "budget_ocr": "20c8fc0fdeabd1fd ab71977387dcc3ce 1",
-      "gcv_page": "- - 0",
-      "words": "ba68759d95647b3a d990a55ea2632907 1",
-      "text_check": "fc5ecacc7d5c3111 db2b3a101614ecfb 1",
-      "shapes": "b95d1c5c360673dd 6bf53329d3152c80 1",
-      "lines": "3c06bd999de6bcf5 8b4ef0e68221fa0d 1",
-      "layout": "09ba22e8e8c477b4 3363131ac74862e4 1",
-      "tables": "631fd4ae7347ffd0 dff814415a6e535d 1",
-      "table_check": "acc40f4c30f6c702 948d340201977079 1",
-      "split": "35cf10204e1cd4ec 03783adf0dd9f748 1",
-      "roles": "91047f104c94aed4 72e4ed6c870e007f 1",
-      "lists": "0b349033bf6c0f33 6a7871db41c39036 1",
-      "role_check": "8163c83abac5a898 9daf78d680b627b4 1",
-      "block_check": "c93aa99501c227e1 12168effb7a74729 1",
-      "values": "085ff8362e1901a8 8526d8f288fd939d 1",
-      "issues_report": "37c0af5c6ea65696 - 1",
-      "repeats_report": "9eff63c23a13008e - 1",
-      "tables_report": "95a1eb8b3585d827 - 1"
     }
   },
   "status": "failed",

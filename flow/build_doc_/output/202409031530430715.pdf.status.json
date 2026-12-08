@@ -3,10 +3,11 @@
   "file_id": "f_ba2c57b30a861a99",
   "source": {
     "path": "input/pdfs/2024-09/202409031530430715.pdf",
-    "sha256": "ba2c57b30a861a9924940fe36fed660cb9fa580e9165280998c1a9c0d3c8f6a2"
+    "sha256": "ba2c57b30a861a9924940fe36fed660cb9fa580e9165280998c1a9c0d3c8f6a2",
+    "record_hash": "c5a76df774e67651"
   },
   "state": {
-    "last_revision": 33,
+    "last_revision": 34,
     "edits_file": "202409031530430715.pdf.edits.yml",
     "edits_hash": "",
     "steps": {
@@ -15,31 +16,6 @@
         "reason": "ValidationError: 1 validation error for GovFile\n  Value error, duplicate page numbers [type=value_error, input_value={'$schema_version': '3.2'...text']}, 'run': 'r17'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
         "at": "2026-12-08T06:44:09.907704+00:00"
       }
-    },
-    "steps_seen": {
-      "import": "ba2c57b30a861a9924940fe36fed660cb9fa580e9165280998c1a9c0d3c8f6a2 ba2c57b30a861a9924940fe36fed660cb9fa580e9165280998c1a9c0d3c8f6a2 1",
-      "text": "c2edd722e37fb027 6685768c81b2d3b0 1",
-      "text_kind": "5295339325b13a47 2353b61bbc0b4779 1",
-      "page_ocr": "- - 0",
-      "ocr_doubt": "72cb17dcf1de1ebf 29a9d10ed070dab7 1",
-      "budget_ocr": "6ef7fb80226584cb 0f061434bd8226d2 1",
-      "gcv_page": "- - 0",
-      "words": "dd616fc4ffd34ab7 662cd3a92d3f63e2 1",
-      "text_check": "cac31fa5e8d6963e cabd8d8f0dabf7c1 1",
-      "shapes": "190c6b70618d6cde 580d8225e4aad0cb 1",
-      "lines": "84dd4746037b0344 863155983d486c0f 1",
-      "layout": "4d83156b37eabb45 673bb98ce3d1aed8 1",
-      "tables": "4b1f6718c3fc7288 44aad6e6887545bc 1",
-      "table_check": "ec4553e4e01dbce7 531b13597462a4f0 1",
-      "split": "16eb7f60afe6f857 7bf5eaabbfcd4e36 1",
-      "roles": "d8c3dd96833d0b37 28f25d55f764b621 1",
-      "lists": "04e04f311c562483 28567064d4c41897 1",
-      "role_check": "3534949c64203539 61fe4eb6b5c46f57 1",
-      "block_check": "0a9b680c27cd111b 61fe4eb6b5c46f57 1",
-      "values": "107e67aeefa3df9d 17504aa7fdf7eefe 1",
-      "issues_report": "88b04e7d6f786c5d - 1",
-      "repeats_report": "a265a0e488ffd363 - 1",
-      "tables_report": "971d47bba4482699 - 1"
     }
   },
   "status": "failed",

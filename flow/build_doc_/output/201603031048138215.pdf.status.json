@@ -3,10 +3,11 @@
   "file_id": "f_6136d70eddc75ff8",
   "source": {
     "path": "input/pdfs/2016-03/201603031048138215.pdf",
-    "sha256": "6136d70eddc75ff885a6f1dbb613680c7df851e7e75e032c3ffd2be18c1d8ecc"
+    "sha256": "6136d70eddc75ff885a6f1dbb613680c7df851e7e75e032c3ffd2be18c1d8ecc",
+    "record_hash": "06fb8e686b91633c"
   },
   "state": {
-    "last_revision": 33,
+    "last_revision": 34,
     "edits_file": "201603031048138215.pdf.edits.yml",
     "edits_hash": "",
     "steps": {
@@ -15,31 +16,6 @@
         "reason": "ValidationError: 1 validation error for GovFile\n  Value error, duplicate page numbers [type=value_error, input_value={'$schema_version': '3.2'...text']}, 'run': 'r17'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
         "at": "2026-12-08T06:41:56.842152+00:00"
       }
-    },
-    "steps_seen": {
-      "import": "6136d70eddc75ff885a6f1dbb613680c7df851e7e75e032c3ffd2be18c1d8ecc 6136d70eddc75ff885a6f1dbb613680c7df851e7e75e032c3ffd2be18c1d8ecc 1",
-      "text": "6eb1c91af0a2e338 c632bc330ae54eb2 1",
-      "text_kind": "6adaefaceeab3450 6b591753e3a41843 1",
-      "page_ocr": "- - 0",
-      "ocr_doubt": "0e493002e2ee02f5 870c32d703c21859 1",
-      "budget_ocr": "85949ed1410d6780 5e71c4d0caf2c39d 1",
-      "gcv_page": "- - 0",
-      "words": "1eb6b99d095ce569 733ef937b25b1fb2 1",
-      "text_check": "820c3446a7191529 5811710ed0d065ee 1",
-      "shapes": "32578ec87167e741 6deba1a0ddcfab28 1",
-      "lines": "f36ca6e7239f1c69 bba752a209959110 1",
-      "layout": "a5599a693dda1cfc f1957ab3ded7b1dd 1",
-      "tables": "1c002e405d7c0ffa 0bed66d37e3148d8 1",
-      "table_check": "9aab1988c990178a a4b9ef43c5c525ef 1",
-      "split": "b38081455e9b17e6 2282402404a11461 1",
-      "roles": "ec1ef7da5e02f160 7082d58411cd87c8 1",
-      "lists": "490eb23b91034db5 bb91adcb6b340a0f 1",
-      "role_check": "616fa0ff79dc4502 45b1d02093b3782c 1",
-      "block_check": "b2288e07a365351e 31aacd7b2ba003b0 1",
-      "values": "a046f8fb1f77062f f9369faf5c87ef84 1",
-      "issues_report": "5c6a55e95f54d0f7 - 1",
-      "repeats_report": "defa6ddc5b9b2407 - 1",
-      "tables_report": "05ff6d4527d7a60b - 1"
     }
   },
   "status": "failed",

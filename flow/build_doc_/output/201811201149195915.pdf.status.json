@@ -3,10 +3,11 @@
   "file_id": "f_21bfb04fa1e2633b",
   "source": {
     "path": "input/pdfs/2018-11/201811201149195915.pdf",
-    "sha256": "21bfb04fa1e2633beea9674d4d2b616c2dd3b54f33b59691aec2b6c58777d4b0"
+    "sha256": "21bfb04fa1e2633beea9674d4d2b616c2dd3b54f33b59691aec2b6c58777d4b0",
+    "record_hash": "b5e1bfefa2dac7cc"
   },
   "state": {
-    "last_revision": 33,
+    "last_revision": 34,
     "edits_file": "201811201149195915.pdf.edits.yml",
     "edits_hash": "",
     "steps": {
@@ -15,31 +16,6 @@
         "reason": "ValidationError: 1 validation error for GovFile\n  Value error, duplicate page numbers [type=value_error, input_value={'$schema_version': '3.2'...text']}, 'run': 'r17'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
         "at": "2026-12-08T06:41:38.521643+00:00"
       }
-    },
-    "steps_seen": {
-      "import": "21bfb04fa1e2633beea9674d4d2b616c2dd3b54f33b59691aec2b6c58777d4b0 21bfb04fa1e2633beea9674d4d2b616c2dd3b54f33b59691aec2b6c58777d4b0 1",
-      "text": "f0268198eec8e3bf 65fafba0639b2641 1",
-      "text_kind": "91b8ca853d9efc21 97a250848db7d043 1",
-      "page_ocr": "- - 0",
-      "ocr_doubt": "d8f8da418de6a32c 50f0208b208a7921 1",
-      "budget_ocr": "4f5055f4dd05a367 e104c1c014329442 1",
-      "gcv_page": "- - 0",
-      "words": "6dfd767b6f25b05c 6e75c31e3bc37f03 1",
-      "text_check": "de30c5a3856d94d6 f9f2af77e99191ad 1",
-      "shapes": "913f537661676160 7f582e64e05da086 1",
-      "lines": "edc926541c784ec6 153b072009480c0e 1",
-      "layout": "2a565706119ac2af ba83fae614fad83d 1",
-      "tables": "bcf77b940bf6af13 83f96d3d7e2777c9 1",
-      "table_check": "d428babf9756e7a7 6340ce06df59f4d3 1",
-      "split": "e053c13dda8df4e6 3ad9afb2bc81a2eb 1",
-      "roles": "451ea43b73d74499 0ac570a93ccb0692 1",
-      "lists": "8cac56f46f6e47dd 0705118c72b8a174 1",
-      "role_check": "62ee575e6ec325ab 73e3b4b1f7e037c1 1",
-      "block_check": "c91126173a783830 73e3b4b1f7e037c1 1",
-      "values": "00b0376892926719 3777ec10e2df3ad3 1",
-      "issues_report": "368dc01a1612e154 - 1",
-      "repeats_report": "d13638cc39c20ef2 - 1",
-      "tables_report": "ddc8149c1fb9f6e7 - 1"
     }
   },
   "status": "failed",

@@ -3,10 +3,11 @@
   "file_id": "f_965e79ac164f71a0",
   "source": {
     "path": "input/pdfs/2014-05/201405261722562715.pdf",
-    "sha256": "965e79ac164f71a0bacce757b3fd2f0030dcad5eb718cafb0265a7ff5f9d9997"
+    "sha256": "965e79ac164f71a0bacce757b3fd2f0030dcad5eb718cafb0265a7ff5f9d9997",
+    "record_hash": "e67e056e5e034aa9"
   },
   "state": {
-    "last_revision": 34,
+    "last_revision": 35,
     "edits_file": "201405261722562715.pdf.edits.yml",
     "edits_hash": "",
     "steps": {
@@ -20,31 +21,6 @@
         "reason": "ValidationError: 1 validation error for GovFile\n  Value error, r1.i362: unknown issue target r1.w179 [type=value_error, input_value={'$schema_version': '3.2'...text']}, 'run': 'r18'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
         "at": "2026-12-08T06:53:04.037135+00:00"
       }
-    },
-    "steps_seen": {
-      "import": "965e79ac164f71a0bacce757b3fd2f0030dcad5eb718cafb0265a7ff5f9d9997 965e79ac164f71a0bacce757b3fd2f0030dcad5eb718cafb0265a7ff5f9d9997 1",
-      "text": "17d1fc8ff5760a0e 72e5d63c5160743f 1",
-      "text_kind": "2b9d0a27c93ba527 f7c19207fbb07f64 1",
-      "page_ocr": "af9b77f65c09257a c7943aa59b384f06 1",
-      "ocr_doubt": "e3e008a9bc264a3c 81e9a959ebdadbd7 1",
-      "budget_ocr": "5c2f75d88292e3aa d7b5322ac3faa8c3 1",
-      "gcv_page": "- - 0",
-      "words": "f0587976acd7c1ab 3e85e5cdc57b8e93 1",
-      "text_check": "cccc4b824cea0dd5 c6e82f84dcca008c 1",
-      "shapes": "0b02d26f873b8fc3 4378502985f1231a 1",
-      "lines": "ee2b949c8021a098 e87b403a2359e9fa 1",
-      "layout": "f6587dd1e332e539 31cf52cbc7639479 1",
-      "tables": "3b2bb5fae74d7a08 f05ccb6941e5a32b 1",
-      "table_check": "218a6805d2b2b3a1 5330d12e42e9c48f 1",
-      "split": "990e743254757c2d 31f46c65a64c17ef 1",
-      "roles": "8abc92b5f7be7975 96f4320c5e682640 1",
-      "lists": "7c6e2757a11aa8df d3d08107633ca371 1",
-      "role_check": "501285b1547f04ea 5f29c463c5e189cf 1",
-      "block_check": "37cbdf18e653914c 6930f129cefb62b3 1",
-      "values": "0821191320fea522 2241d3b5d4ec8995 1",
-      "issues_report": "311f67a9d02a0b57 - 1",
-      "repeats_report": "2b351c00d31d33db - 1",
-      "tables_report": "cd458a2a37c415e3 - 1"
     }
   },
   "status": "failed",
