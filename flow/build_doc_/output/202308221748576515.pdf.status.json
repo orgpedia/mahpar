@@ -9,7 +9,13 @@
     "last_revision": 31,
     "edits_file": "202308221748576515.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {},
+    "steps": {
+      "text": {
+        "status": "failed",
+        "reason": "ValidationError: 1 validation error for GovFile\n  Value error, duplicate page numbers [type=value_error, input_value={'$schema_version': '3.2'...text']}, 'run': 'r17'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+        "at": "2026-12-08T06:47:11.517020+00:00"
+      }
+    },
     "steps_seen": {
       "import": "e0a7009ba7ab6e60ee1dff80066435f5580a6896972042053d4aaeff2afa3a30 e0a7009ba7ab6e60ee1dff80066435f5580a6896972042053d4aaeff2afa3a30 1",
       "text": "da8cc5b0fade0bfb 6ff479c1431bab6d 1",
@@ -36,7 +42,7 @@
       "tables_report": "8c27e3c10f0f024e - 1"
     }
   },
-  "status": "done",
+  "status": "failed",
   "issues": {
     "total": 1,
     "by_code": {
@@ -143,5 +149,8 @@
   "pages": 2,
   "image_pages": 0,
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "fingerprint": "06b7d59d7afba376"
+  "problem": {
+    "step": "text",
+    "reason": "ValidationError: 1 validation error for GovFile\n  Value error, duplicate page numbers [type=value_error, input_value={'$schema_version': '3.2'...text']}, 'run': 'r17'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+  }
 }

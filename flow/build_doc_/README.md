@@ -3,24 +3,28 @@
 <!-- issues -->
 ## Issues
 
-Over 161 files (written by `docflow export`).
+Over 196 files (written by `docflow export`).
 
 | Step | Issue | Severity | Files | Share | Count |
 |---|---|---|--:|--:|--:|
-| text | `unipdf:unconverted_char` | warning | 1 | 0.6% | 6,848 |
-| text | `core:text_by_ocr` | info | 18 | 11.2% | 34 |
-| text | `core:text_broken_reph` | warning | 3 | 1.9% | 14 |
-| text | `unipdf:no_converter` | warning | 1 | 0.6% | 1 |
-| text_check | `core:text_suspect` | info | 10 | 6.2% | 10 |
-| text_check | `core:text_suspect` | warning | 1 | 0.6% | 1 |
-| table_check | `core:table_column_empty` | info | 25 | 15.5% | 182 |
-| table_check | `core:table_total` | warning | 3 | 1.9% | 47 |
-| role_check | `core:section_inferred` | info | 45 | 28.0% | 52 |
-| role_check | `core:role_missing` | warning | 5 | 3.1% | 10 |
-| role_check | `core:running_header` | warning | 2 | 1.2% | 7 |
-| role_check | `core:date_order` | warning | 4 | 2.5% | 4 |
-| role_check | `core:section_missing` | warning | 2 | 1.2% | 2 |
-| block_check | `core:table_review` | info | 45 | 28.0% | 93 |
-| block_check | `core:block_unfinished` | info | 59 | 36.6% | 84 |
-| block_check | `core:lines_run_together` | info | 2 | 1.2% | 2 |
+| text | `unipdf:unconverted_char` | warning | 1 | 0.5% | 6,848 |
+| text | `core:text_by_ocr` | info | 30 | 15.3% | 77 |
+| text | `core:text_left` | info | 15 | 7.7% | 58 |
+| text | `core:text_broken_reph` | warning | 4 | 2.0% | 16 |
+| text | `unipdf:no_converter` | warning | 1 | 0.5% | 1 |
+| text_check | `core:text_suspect` | info | 12 | 6.1% | 12 |
+| text_check | `core:text_suspect` | warning | 1 | 0.5% | 1 |
+| table_check | `core:table_column_empty` | info | 28 | 14.3% | 207 |
+| table_check | `core:table_total` | warning | 3 | 1.5% | 47 |
+| table_check | `core:table_rows_missing` | warning | 1 | 0.5% | 1 |
+| role_check | `core:section_inferred` | info | 68 | 34.7% | 82 |
+| role_check | `core:role_missing` | warning | 23 | 11.7% | 37 |
+| role_check | `core:marker_sequence` | warning | 7 | 3.6% | 13 |
+| role_check | `core:running_header` | warning | 5 | 2.6% | 13 |
+| role_check | `core:date_order` | warning | 4 | 2.0% | 4 |
+| role_check | `core:section_missing` | warning | 2 | 1.0% | 2 |
+| role_check | `core:value_missing` | warning | 2 | 1.0% | 2 |
+| block_check | `core:block_unfinished` | info | 79 | 40.3% | 324 |
+| block_check | `core:table_review` | info | 53 | 27.0% | 107 |
+| block_check | `core:lines_run_together` | info | 9 | 4.6% | 9 |
 <!-- /issues -->

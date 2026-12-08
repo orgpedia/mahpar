@@ -9,7 +9,18 @@
     "last_revision": 32,
     "edits_file": "20110721193625001.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {},
+    "steps": {
+      "text": {
+        "status": "failed",
+        "reason": "ValidationError: 1 validation error for GovFile\n  Value error, duplicate page numbers [type=value_error, input_value={'$schema_version': '3.2'..._ocr']}, 'run': 'r18'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+        "at": "2026-12-08T06:41:58.037781+00:00"
+      },
+      "page_ocr": {
+        "status": "failed",
+        "reason": "ValidationError: 1 validation error for GovFile\n  Value error, r1.i297: unknown issue target r1.w1 [type=value_error, input_value={'$schema_version': '3.2'..._ocr']}, 'run': 'r18'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+        "at": "2026-12-08T06:52:57.398091+00:00"
+      }
+    },
     "steps_seen": {
       "import": "6178ee6568bae81c74706dcff8d1387aec6c5ccca5f4f59d73931bfa0cd0c826 6178ee6568bae81c74706dcff8d1387aec6c5ccca5f4f59d73931bfa0cd0c826 1",
       "text": "e8ca0f0b5a23ae39 bafce076358594aa 1",
@@ -36,7 +47,7 @@
       "tables_report": "34a51a2308c235c1 - 1"
     }
   },
-  "status": "done",
+  "status": "failed",
   "issues": {
     "total": 6866,
     "by_code": {
@@ -168,5 +179,8 @@
   "pages": 3,
   "image_pages": 3,
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "fingerprint": "06b7d59d7afba376"
+  "problem": {
+    "step": "text",
+    "reason": "ValidationError: 1 validation error for GovFile\n  Value error, duplicate page numbers [type=value_error, input_value={'$schema_version': '3.2'..._ocr']}, 'run': 'r18'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+  }
 }
