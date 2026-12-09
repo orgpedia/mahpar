@@ -4,10 +4,11 @@
   "source": {
     "path": "input/pdfs/2021-12/202112151555174015.pdf",
     "sha256": "6e0952e125ec3fe186de245dce44bd46b64399112cb0744decfead768c79eda4",
-    "record_hash": "bde4bec9d6a9aaf4"
+    "record_hash": "11623e629f47cd57",
+    "sha1": "F7TKQNFYOALMHBF5TOXYAWOMYMRSP7BP"
   },
   "state": {
-    "last_revision": 36,
+    "last_revision": 37,
     "edits_file": "202112151555174015.pdf.edits.yml",
     "edits_hash": "",
     "steps": {}
