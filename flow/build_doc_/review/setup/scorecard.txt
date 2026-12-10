@@ -1,36 +1,36 @@
-mahpar: 196 GRs read (0 set aside, left out); beside mahbah (1,595 GRs), mahdis (169 GRs), mahtrib (4,346 GRs)
+mahpar: 204 GRs read (0 set aside, left out); beside mahbah (1,595 GRs), mahdis (169 GRs), mahtrib (4,346 GRs)
 
 each cell: how many, and their share of the column's GRs (or of what the measure says, [of ...])
 
                                                          all   mahbah     before 2010   mahbah       2010-2019   mahbah       from 2020   mahbah
-GRs                                                      196                       13                      114                       69         
-pages                                                    638                       73                      327                      238         
-pages read by OCR                                         77                       31                       34                       12         
+GRs                                                      204                       13                      114                       77         
+pages                                                    662                       73                      327                      262         
+pages read by OCR                                         60                       31                       17                       12         
 
-scans (a page with no text layer)                  1 (0.5%)      0.2%         0 (0%)         -       1 (0.9%)         -         0 (0%)      0.2%
-legacy font or hidden text, read by OCR          29 (14.8%)      1.3%      6 (46.2%)         -     15 (13.2%)         -      8 (11.6%)      1.3%
-pages read by OCR [of pages]                     77 (12.1%)      1.2%     31 (42.5%)         -     34 (10.4%)         -        12 (5%)      1.2%
-words a page (median)                                   236       248            234         -            237         -            232       248
+scans (a page with no text layer)                    0 (0%)      0.2%         0 (0%)         -         0 (0%)         -         0 (0%)      0.2%
+legacy font or hidden text, read by OCR          26 (12.7%)      1.3%      6 (46.2%)         -     12 (10.5%)         -      8 (10.4%)      1.3%
+pages read by OCR [of pages]                      60 (9.1%)      1.2%     31 (42.5%)         -      17 (5.2%)         -      12 (4.6%)      1.2%
+words a page (median)                                   237       248            234         -            237         -            238       248
 under 30 words a page                                0 (0%)        0%         0 (0%)         -         0 (0%)         -         0 (0%)        0%
 characters not converted                             2 (1%)        2%         0 (0%)         -       2 (1.8%)         -         0 (0%)        2%
 no subject                                           2 (1%)      0.1%         0 (0%)         -       2 (1.8%)         -         0 (0%)      0.1%
-no order number                                      2 (1%)      0.1%         0 (0%)         -       1 (0.9%)         -       1 (1.4%)      0.1%
-no order kind                                      5 (2.6%)      0.3%      2 (15.4%)!        -       2 (1.8%)         -       1 (1.4%)      0.3%
-no issue date                                      5 (2.6%)      3.3%      3 (23.1%)!        -       2 (1.8%)         -         0 (0%)      3.3%
-no GR code                                       20 (10.2%)      0.8%     12 (92.3%)!        -       5 (4.4%)         -       3 (4.3%)      0.8%
+no order number                                      2 (1%)      0.1%         0 (0%)         -       1 (0.9%)         -       1 (1.3%)      0.1%
+no order kind                                      5 (2.5%)      0.3%      2 (15.4%)!        -       2 (1.8%)         -       1 (1.3%)      0.3%
+no issue date                                      5 (2.5%)      3.3%      3 (23.1%)!        -       2 (1.8%)         -         0 (0%)      3.3%
+no GR code                                        20 (9.8%)      0.8%     12 (92.3%)!        -       5 (4.4%)         -       3 (3.9%)      0.8%
 no issue date, nor the portal's                      0 (0%)        0%         0 (0%)         -         0 (0%)         -         0 (0%)        0%
 no decision section                                  2 (1%)      0.4%       1 (7.7%)         -       1 (0.9%)         -         0 (0%)      0.4%
 no masthead section                                  2 (1%)        0%       1 (7.7%)!        -       1 (0.9%)         -         0 (0%)        0%
-no signature section                               5 (2.6%)      0.9%       1 (7.7%)         -       2 (1.8%)         -       2 (2.9%)      0.9%
-a section found without its heading              68 (34.7%)      8.7%      9 (69.2%)         -     38 (33.3%)         -     21 (30.4%)      8.7%
-with tables                                      71 (36.2%)     76.1%      2 (15.4%)         -     42 (36.8%)         -     27 (39.1%)     76.1%
+no signature section                               5 (2.5%)      0.9%       1 (7.7%)         -       2 (1.8%)         -       2 (2.6%)      0.9%
+a section found without its heading              68 (33.3%)      8.7%      9 (69.2%)         -     38 (33.3%)         -     21 (27.3%)      8.7%
+with tables                                      71 (34.8%)     76.1%      2 (15.4%)         -     42 (36.8%)         -     27 (35.1%)     76.1%
 a table cell spilling                                0 (0%)      1.9%         0 (0%)         -         0 (0%)         -         0 (0%)      1.9%
 a scan's table not kept                              0 (0%)      0.1%         0 (0%)         -         0 (0%)         -         0 (0%)      0.1%
-flagged: a sentence cut in two                   79 (40.3%)     20.3%      9 (69.2%)         -     44 (38.6%)         -     26 (37.7%)     20.3%
-flagged: a table to check                          53 (27%)      9.1%      4 (30.8%)         -     32 (28.1%)         -     17 (24.6%)      9.1%
-flagged: list lines read as one paragraph          9 (4.6%)      0.8%       1 (7.7%)         -         8 (7%)!        -         0 (0%)      0.8%
-flagged: suspect characters                       13 (6.6%)     19.4%       1 (7.7%)         -       6 (5.3%)         -       6 (8.7%)     19.4%
-issue date = portal's date (of those read)      183 (98.9%)     99.6%      7 (87.5%)!        -    108 (99.1%)         -      68 (100%)     99.6%
+flagged: a sentence cut in two                   79 (38.7%)     20.3%      9 (69.2%)         -     44 (38.6%)         -     26 (33.8%)     20.3%
+flagged: a table to check                          53 (26%)      9.1%      4 (30.8%)         -     32 (28.1%)         -     17 (22.1%)      9.1%
+flagged: list lines read as one paragraph          9 (4.4%)      0.8%       1 (7.7%)         -         8 (7%)!        -         0 (0%)      0.8%
+flagged: suspect characters                       13 (6.4%)     19.4%       1 (7.7%)         -       6 (5.3%)         -       6 (7.8%)     19.4%
+issue date = portal's date (of those read)        191 (99%)     99.6%      7 (87.5%)!        -    108 (99.1%)         -      76 (100%)     99.6%
 GR code = portal's code (of those read)                   -         -              -         -              -         -              -         -
 
 ! worse than mahbah, mahdis, mahtrib by 5 points or more

@@ -11,7 +11,32 @@
     "last_revision": 22,
     "edits_file": "201511031653246615.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {}
+    "steps": {},
+    "steps_seen": {
+      "import": "a59e69cf733f978bd8321d79112835b77cb7fb5c6b7f9c8c91821ecdae66dffe a59e69cf733f978bd8321d79112835b77cb7fb5c6b7f9c8c91821ecdae66dffe 1",
+      "text": "365d6f1316794e57 7e563f23d33d5ce7 1",
+      "text_kind": "f226f733a2df9364 898de216c74e8a3c 1",
+      "page_ocr": "fbe66f8f8ba839c2 a78c68949b27415d 1",
+      "ocr_doubt": "688782ad777c4ae3 47052394b5f4e811 1",
+      "budget_ocr": "7b04ae6e6473c6d9 30a2bc5ba0c475a0 1",
+      "gcv_page": "- - 0",
+      "words": "c706239ba1cc0b34 efa60d54a2d27d09 1",
+      "text_check": "1b296c09a84ee79e 009ae8c2bac442de 1",
+      "shapes": "85f5010aefdc2f56 264d27e8a2ea4eed 1",
+      "lines": "4cf2341bf44fcfd3 8ba6066583ae36bb 1",
+      "layout": "8d11f05b7a35fbb4 7d3bd2f2212c0e9c 1",
+      "tables": "ef943c5d814e98f2 1c92a1e1c86778fc 1",
+      "table_check": "ef74770c4be27d0f df1cde6fad8dfda9 1",
+      "split": "2f81bbada8006578 6148e849a5ab994b 1",
+      "roles": "38e6eb2ecaf48644 d8428a9965ad4d8e 1",
+      "lists": "54a8c0a1eaf7a399 ecce1d4e459df02d 1",
+      "role_check": "79f2b766ad56c961 d5303a4470af9526 1",
+      "block_check": "efe2e9a2b6437e56 3564e1758be5460c 1",
+      "values": "e56b48fb9b5a6aff 1cd068d9b103b395 1",
+      "issues_report": "70d8c4324e63919c - 1",
+      "repeats_report": "569d956c69bc7516 - 1",
+      "tables_report": "8795ec30b7f57b98 - 1"
+    }
   },
   "status": "done",
   "issues": {
@@ -140,9 +165,10 @@
   "image_pages": 3,
   "output": {
     "path": "../../export/build_doc_/201511031653246615.pdf.govdoc.json.zst",
-    "sha256": "2e64cbacead9ab68e5fa70356a3a579901d81b7a196ae8f7d985a749515f6ff1",
-    "size": 28129,
-    "revision": 20
+    "sha256": "999802af010f391adb14de0775ba13cbcdc15f5df3038734d8068f655eb4c63a",
+    "sha1": "GXFTSMR3FS3RUSRSNGAXVGXIJHD44DHV",
+    "size": 28393,
+    "revision": 22
   },
   "fingerprint_applies": "4f093582ffd9ba6a"
 }

@@ -28,13 +28,14 @@
   "output": {
     "path": "../../export/translate_/201809281249497015.pdf.en.json.zst",
     "sha256": "3838a5158ac1cc8ff9996d62ac005e3bc7ddee73354584b134485f658a8859c0",
+    "sha1": "HGE7WUTIJUZUJX7PUIYE5ALOPWOTYSUH",
     "size": 500,
     "revision": 4
   },
   "pages": 2,
   "image_pages": 0,
   "base": {
-    "sha256": "4ef052a18d6e7c2e2605ec3dc513ffd967e9c7554e402ec4b35715d99d3ac78d",
+    "sha256": "635bd13406c8c2c02ac128478a0c03fd5612adfe86227ee91a7cfd9c46be1824",
     "key": "c5ab8bfd24120013"
   },
   "fingerprint_applies": "ee3e7dc385b577dc",

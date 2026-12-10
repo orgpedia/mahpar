@@ -8,18 +8,37 @@
     "sha1": "HKVL3WW6E6GBGTX622ZRLOHE4776N36V"
   },
   "state": {
-    "last_revision": 35,
+    "last_revision": 36,
     "edits_file": "202106231216037315.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {
-      "text": {
-        "status": "failed",
-        "reason": "ValidationError: 1 validation error for GovFile\n  Value error, duplicate page numbers [type=value_error, input_value={'$schema_version': '3.2'...text']}, 'run': 'r17'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
-        "at": "2026-12-08T06:42:20.838256+00:00"
-      }
+    "steps": {},
+    "steps_seen": {
+      "import": "86206c3fd0899a80e9dae1f2c87953f24ebe64104c9ef3f78a6adb8d9977f9d0 86206c3fd0899a80e9dae1f2c87953f24ebe64104c9ef3f78a6adb8d9977f9d0 1",
+      "text": "52b8f72658f869d5 e2a4330c0f1a985b 1",
+      "text_kind": "8c5b7d66125bef21 5761dfe9b7127267 1",
+      "page_ocr": "- - 0",
+      "ocr_doubt": "7e216f0ce979168e 3b41866fa059b804 1",
+      "budget_ocr": "c06f81a40f8f3537 0a60d0c5e6ce6e69 1",
+      "gcv_page": "- - 0",
+      "words": "f2f5f0bdd765a8f8 afcbe6822c43eedd 1",
+      "text_check": "7c60e1e74e411d83 29a9048b1a571f6f 1",
+      "shapes": "56aebebdcc313838 633d31e773b33b28 1",
+      "lines": "dc2c74262eee9e2c f717ad7e2f12ecdf 1",
+      "layout": "c44b638f2a9b3962 5f9a0a41bd8be9cb 1",
+      "tables": "5ba15c88742d68ee 6d8c63dbf13a92aa 1",
+      "table_check": "fb9d0be12510cd2a bd11214572595689 1",
+      "split": "40a2c6bcf9ad64b1 bb8bf68ce427fa3d 1",
+      "roles": "8d161e400b785b47 edc2ce5fb79eca1e 1",
+      "lists": "80adda5646219348 b5d830b000a70a46 1",
+      "role_check": "4645b5c669500344 14f2103ee49c84a8 1",
+      "block_check": "1a11846a6801626a 14f2103ee49c84a8 1",
+      "values": "a01471bc6b5b03e9 b97636f336ec004f 1",
+      "issues_report": "d773ade83f383cdf - 1",
+      "repeats_report": "d81cad9505490676 - 1",
+      "tables_report": "1ed1dea9b4b90103 - 1"
     }
   },
-  "status": "failed",
+  "status": "done",
   "issues": {
     "total": 1,
     "by_code": {
@@ -119,15 +138,13 @@
   },
   "output": {
     "path": "../../export/build_doc_/202106231216037315.pdf.govdoc.json.zst",
-    "sha256": "5b4c4295b3d83e89f7ee5096938455ef0d27152803397e0347fe24cac476d458",
-    "size": 21621,
-    "revision": 33
+    "sha256": "e449b3a1d50a80d90a3d0f420b073118ba4aa48e74f5833a8d620a7259aa275c",
+    "sha1": "WNPQ2CVOY7D46PSGMIWFRO64PWBSPB5X",
+    "size": 21861,
+    "revision": 36
   },
   "pages": 2,
   "image_pages": 0,
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "problem": {
-    "step": "text",
-    "reason": "ValidationError: 1 validation error for GovFile\n  Value error, duplicate page numbers [type=value_error, input_value={'$schema_version': '3.2'...text']}, 'run': 'r17'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
-  }
+  "fingerprint": "128258a7e739ad32"
 }
