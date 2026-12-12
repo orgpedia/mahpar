@@ -1,1 +1,5 @@
-../../../../export/build_glossary_/collections/collections.tsv
+id	label	mr	en	kind	grs	abbreviations	other mr	other en	joined
+mahadmin:n20f425a6bc	Ministry of Social Justice and Empowerment	सामाजिक न्याय व अधिकारीता मंत्रालय	Ministry of Social Justice and Empowerment	organisation	1		सामाजिक न्याय व अधिकारिता मंत्रालय	Ministry of Social Justice and empowerment | Social Justice and Empowerment Ministry	
+mahadmin:n2485c92c62	Maharashtra State Legislature		Maharashtra State Legislature	organisation	1				
+mahadmin:n77b1038690	Maharashtra Legislature	विधानसभा	Maharashtra Legislature	organisation	13		विधान सभा | महाराष्ट्रर विधिमंडळ | महाराष्ट्र विधानमंडळ | महाराष्ट्र विधान मंडळ	assembly | Assembly | Vidhan Sabha | Maharashtra Legislative Assembly | Maharashtra State Legislation | Vidhansabha	
+mahpar:nd61e280bab	Assurance Committee of Maharashtra Legislative Assembly	महाराष्ट्र विधानसभा आश्वासन समिती	Assurance Committee of Maharashtra Legislative Assembly	committee	9			Committee on Government Assurances of Legislative Assembly | Maharashtra Legislative Assurance Committee of the Assembly | Committee on Government Assurances of the Maharashtra Legislative Assembly	
