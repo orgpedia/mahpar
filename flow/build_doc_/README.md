@@ -9,8 +9,7 @@ Over 204 files (written by `docflow export`).
 |---|---|---|--:|--:|--:|
 | text | `unipdf:unconverted_char` | warning | 1 | 0.5% | 6,848 |
 | text | `core:text_by_ocr` | info | 26 | 12.7% | 60 |
-| text | `core:text_left` | info | 15 | 7.4% | 58 |
-| text | `core:text_broken_reph` | warning | 4 | 2.0% | 16 |
+| text | `core:text_left` | info | 14 | 6.9% | 56 |
 | text | `unipdf:no_converter` | warning | 1 | 0.5% | 1 |
 | text_check | `core:text_suspect` | info | 12 | 5.9% | 12 |
 | text_check | `core:text_suspect` | warning | 1 | 0.5% | 1 |

@@ -2,7 +2,7 @@
  "dept": "mahpar",
  "grs": 204,
  "set_aside": 0,
- "date": "2026-12-13",
+ "date": "2026-12-15",
  "run": {
   "listed": 204,
   "to_read": 204,
@@ -10,6 +10,9 @@
   "set_aside": 0,
   "failed": 0,
   "excluded": 0,
+  "in_part": 0,
+  "unread_grs": 1,
+  "unread_pages": 1,
   "not_read": 0
  },
  "numbers": {
@@ -687,13 +690,6 @@
    "share": 4.4,
    "grs": 9
   },
-  "core:text_broken_reph": {
-   "step": "text",
-   "severity": "warning",
-   "issues": 16,
-   "share": 2.0,
-   "grs": 4
-  },
   "core:section_missing": {
    "step": "role_check",
    "severity": "warning",
@@ -739,9 +735,9 @@
   "core:text_left": {
    "step": "text",
    "severity": "info",
-   "issues": 58,
-   "share": 7.4,
-   "grs": 15
+   "issues": 56,
+   "share": 6.9,
+   "grs": 14
   },
   "unipdf:no_converter": {
    "step": "text",
