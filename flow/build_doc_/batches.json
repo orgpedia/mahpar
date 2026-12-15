@@ -177,5 +177,20 @@
   "cost": 0.0504,
   "closed_at": "2026-12-08T06:56:47.160683+00:00",
   "answers": 1
+ },
+ {
+  "id": "indic-20261215T062427-2",
+  "model": "indic",
+  "service": "indic",
+  "handle": "batch_074ffede318e443c8439b006",
+  "keys": [
+   "a7b28894d2fa8126b4dff3582a22ac4ffff0726e40bbfd884a3f27a63a442206"
+  ],
+  "files": [
+   "f_ccb4877021d02431"
+  ],
+  "sent_at": "2026-12-15T06:24:27.598832+00:00",
+  "state": "open",
+  "cost": 0.0504
  }
 ]
